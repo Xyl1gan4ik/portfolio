@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Дмитро — веб-розробник</title>
+<title>Дмитро — Full-Stack-розробник</title>
 <meta name="description" content="Дмитро — веб-розробник: сайти під ключ, адмін-панелі, онлайн-оплата і деплой.">
 <meta property="og:title" content="Дмитро — веб-розробник">
 <meta property="og:description" content="Сайти під ключ: дизайн, фронтенд, бекенд, адмін-панель і деплой.">
@@ -178,7 +178,7 @@
     <div class="wrap">
       <p class="badge" id="badge"><span class="dot" aria-hidden="true"></span><span data-i18n="open">Відкритий до роботи: фриланс і проєкти</span></p>
       <h1 class="display" data-i18n="hero_title">Сайти під ключ — від дизайну до деплою</h1>
-      <p class="hero-sub" data-i18n="hero_sub">Інтерфейс, фронтенд, бекенд, адмін-панель і онлайн-оплата: за весь проєкт відповідає одна людина.</p>
+      <p class="hero-sub" data-i18n="hero_sub">Інтерфейс, фронтенд, бекенд, адмін-панель: за весь проєкт відповідає одна людина.</p>
       <div class="hero-actions">
         <a class="btn btn-blue tg-link" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.6l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4 1.3z"/></svg><span data-i18n="cta_tg">Написати в Telegram</span></a>
         <a class="btn btn-white" href="#work"><span data-i18n="cta_work">Дивитися проєкти</span> ↓</a>
@@ -226,22 +226,6 @@
     </div>
   </section>
 
-  <!-- CODE -->
-  <section id="code" class="pad" style="padding-top:0">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><span class="sec-num">04</span><h2 class="display" data-i18n="code_title">Код</h2></div>
-        <p data-i18n="code_sub">Кілька фрагментів, щоб було видно, як я пишу.</p>
-      </div>
-      <div class="code-box">
-        <div class="code-top">
-          <div class="files" role="tablist" id="code-tabs" aria-label="Code"></div>
-          <button type="button" class="copy" id="copy" data-i18n="copy">Копіювати</button>
-        </div>
-        <pre><code id="code-view"></code></pre>
-      </div>
-    </div>
-  </section>
 
   <!-- ABOUT -->
   <section id="about" class="pad" style="border-top:3px solid #111">
@@ -265,8 +249,9 @@
       <h2 class="display" data-i18n="contact_title">Маєте проєкт?</h2>
       <p data-i18n="contact_sub">Найшвидше — у Telegram, зазвичай відповідаю протягом дня. Або напишіть на пошту.</p>
       <div class="actions">
-        <a class="btn btn-yellow tg-link" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.6l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4 1.3z"/></svg><span class="tg-text">Telegram</span></a>
-        <a class="btn btn-white" id="email" href="#"></a>
+        <a class="btn btn-yellow tg-link" href="https://t.me/otcseller777" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.6l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4 1.3z"/></svg><span class="tg-text">Telegram</span></a>
+        <a class="btn btn-white" id="wa" href="https://wa.me/40756388764" target="_blank" rel="noopener" hidden>WhatsApp</a>
+        <a class="btn btn-white" id="email" href="mailto:dmitrijserban82@gmail.com"></a>
       </div>
     </div>
   </section>
@@ -299,7 +284,7 @@ const DICT = {
     nav_work: 'Проєкти', nav_stack: 'Стек', nav_code: 'Код', nav_about: 'Про мене', nav_contact: 'Контакти',
     open: 'Відкритий до роботи: фриланс і проєкти',
     hero_title: 'Сайти під ключ — від дизайну до деплою',
-    hero_sub: 'Інтерфейс, фронтенд, бекенд, адмін-панель і онлайн-оплата: за весь проєкт відповідає одна людина.',
+    hero_sub: 'Інтерфейс, фронтенд, бекенд, адмін-панель: за весь проєкт відповідає одна людина.',
     cta_tg: 'Написати в Telegram', cta_work: 'Дивитися проєкти',
     st_projects: 'проєкти в продакшені', st_since: 'рік, з якого роблю сайти', st_reply: 'год — відповідь на заявку',
     work_title: 'Проєкти', work_sub: 'Натисніть на зображення, щоб погортати скриншоти сайту та адмін-панелі.',
@@ -313,7 +298,7 @@ const DICT = {
     code_title: 'Код', code_sub: 'Кілька фрагментів, щоб було видно, як я пишу.',
     copy: 'Копіювати', copied: 'Скопійовано ✓',
     about_title: 'Про мене',
-    about_text: 'Мене звати Дмитро, мені 20. Роблю сайти під ключ: від макета до адмін-панелі, онлайн-оплати та деплою. Запустив сервіс доставки обідів з оплатою через LiqPay та інтернет-магазин косметики з власною адмінкою.',
+    about_text: 'Мене звати Дмитро, мені 20. Роблю сайти під ключ: від макета до адмін-панелі, онлайн-оплати та деплою.',
     f_role: 'Роль', f_role_v: 'Веб-розробник повного циклу',
     f_age: 'Вік', f_age_v: '20 років',
     f_format: 'Формат', f_format_v: 'Фриланс · проєкти',
@@ -327,7 +312,7 @@ const DICT = {
     nav_work: 'Proiecte', nav_stack: 'Stack', nav_code: 'Cod', nav_about: 'Despre mine', nav_contact: 'Contact',
     open: 'Disponibil pentru proiecte și freelance',
     hero_title: 'Site-uri la cheie — de la design la lansare',
-    hero_sub: 'Interfață, frontend, backend, panou de administrare și plăți online: un singur om răspunde de tot proiectul.',
+    hero_sub: 'Interfață, frontend, backend, panou de administrare: un singur om răspunde de tot proiectul.',
     cta_tg: 'Scrie-mi pe Telegram', cta_work: 'Vezi proiectele',
     st_projects: 'proiecte în producție', st_since: 'anul în care am început', st_reply: 'h — răspuns la cerere',
     work_title: 'Proiecte', work_sub: 'Apasă pe imagine ca să răsfoiești capturi ale site-ului și ale panoului de administrare.',
@@ -341,7 +326,7 @@ const DICT = {
     code_title: 'Cod', code_sub: 'Câteva fragmente, ca să vezi cum scriu cod.',
     copy: 'Copiază', copied: 'Copiat ✓',
     about_title: 'Despre mine',
-    about_text: 'Mă numesc Dmytro și am 20 de ani. Fac site-uri la cheie: de la machetă la panou de administrare, plăți online și lansare. Am lansat un serviciu de livrare de prânzuri cu plată prin LiqPay și un magazin online de cosmetice cu panou de administrare propriu.',
+    about_text: 'Mă numesc Dmytro și am 20 de ani. Fac site-uri la cheie: de la machetă la panou de administrare, plăți online și lansare.',
     f_role: 'Rol', f_role_v: 'Web developer full-cycle',
     f_age: 'Vârstă', f_age_v: '20 de ani',
     f_format: 'Format', f_format_v: 'Freelance · proiecte',
@@ -369,7 +354,7 @@ const DICT = {
     code_title: 'Code', code_sub: 'A few snippets so you can see how I write code.',
     copy: 'Copy', copied: 'Copied ✓',
     about_title: 'About me',
-    about_text: 'I’m Dmytro, 20. I build websites end to end: from the mockup to the admin panel, online payments and deploy. I’ve launched a lunch delivery service with LiqPay payments and an online cosmetics store with its own admin panel.',
+    about_text: 'I’m Dmytro, 20. I build websites end to end: from the mockup to the admin panel, online payments and deploy. ',
     f_role: 'Role', f_role_v: 'Full-cycle web developer',
     f_age: 'Age', f_age_v: '20',
     f_format: 'Format', f_format_v: 'Freelance · projects',
@@ -512,6 +497,8 @@ const nick = String(SITE.telegram || '').replace(/^@/, '');
 document.querySelectorAll('.tg-link').forEach(a => { a.href = 'https://t.me/' + nick; });
 document.querySelectorAll('.tg-text').forEach(s => { s.textContent = nick && nick !== 'username' ? '@' + nick : 'Telegram'; });
 $('email').href = 'mailto:' + SITE.email; $('email').textContent = SITE.email;
+const wa = String(SITE.whatsapp || '').replace(/\D/g, '');
+if (wa) { $('wa').href = 'https://wa.me/' + wa; $('wa').hidden = false; }
 $('year').textContent = new Date().getFullYear();
 
 /* language */
