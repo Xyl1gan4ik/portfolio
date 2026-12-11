@@ -90,7 +90,8 @@
   .tabs button[aria-selected="true"]{background:#ffd400;border-color:#ffd400;color:#111}
   .stack-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
   .tool{border:3px solid #fff;padding:22px 24px}
-  .tool b{display:block;font-family:'Dela Gothic One',sans-serif;font-weight:400;font-size:22px}
+  .tool b{display:block;font-family:'Dela Gothic One',sans-serif;font-weight:400;font-size:22px;overflow-wrap:break-word}
+  .dots{display:none}
   .tool span{display:block;margin-top:8px;font-size:15px;line-height:1.5;color:#ccc}
 
   /* process */
@@ -154,7 +155,23 @@
     .btn:hover{transform:none;box-shadow:4px 4px 0 #111}
     /* кнопки одинаковой ширины */
     .hero-actions .btn,.actions .btn{flex:1 1 100%;justify-content:center;margin-right:4px}
-    .grid{gap:28px}
+    /* проекты: горизонтальная прокрутка свайпом */
+    #projects{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 14px;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+    #projects::-webkit-scrollbar{display:none}
+    #projects .card{flex:0 0 86%;margin-right:0;scroll-snap-align:start}
+    .dots{display:flex;justify-content:center;gap:8px;margin-top:14px}
+    .dots button{width:12px;height:12px;padding:0;border:2px solid #111;background:#fff;cursor:pointer}
+    .dots button[aria-current="true"]{background:#111;width:28px}
+    /* вкладки стека: один ряд, листается вбок */
+    .tabs{flex-wrap:nowrap;gap:6px;overflow-x:auto;margin:0 -20px 24px;padding:0 20px 4px;scrollbar-width:none}
+    .tabs::-webkit-scrollbar{display:none}
+    .tabs button{flex:1 0 auto;min-height:40px;padding:0 clamp(6px,2vw,12px);border-width:2px;font-size:clamp(11px,3.3vw,13px);white-space:nowrap}
+    .tabs{margin-left:0;margin-right:0;padding-left:0;padding-right:0;gap:5px}
+    /* карточки стека меньше */
+    .stack-grid{gap:12px}
+    .tool{padding:16px 18px;border-width:2px}
+    .tool b{font-size:17px;line-height:1.3;overflow-wrap:anywhere}
+    .tool span{font-size:14px;margin-top:6px}
     .card-body{padding:20px}
     .card-title a{font-size:24px}
     .json pre{padding:18px;font-size:12px}
@@ -208,6 +225,7 @@
         <p data-i18n="work_sub">Натисніть на зображення, щоб погортати скриншоти сайту та адмін-панелі.</p>
       </div>
       <div class="grid" id="projects"></div>
+      <div class="dots" id="proj-dots" aria-label="Projects"></div>
     </div>
   </section>
 
@@ -404,7 +422,25 @@ function renderProjects(t) {
         ${(p.tags || []).length ? `<div class="card-tags">${p.tags.map(x => `<span>${esc(x)}</span>`).join('')}</div>` : ''}
       </div></article>`;
   }).join('');
+  $('proj-dots').innerHTML = PROJECTS.length > 1 ? PROJECTS.map((p, i) =>
+    `<button type="button" data-dot="${i}" aria-label="${esc(p.title)}" aria-current="${i === 0}"></button>`).join('') : '';
+  updateDots();
 }
+/* точки под каруселью проектов (на телефоне) */
+function updateDots() {
+  const box = $('projects'), cards = box.children;
+  if (!cards.length) return;
+  const step = cards.length > 1 ? cards[1].offsetLeft - cards[0].offsetLeft : 1;
+  const max = box.scrollWidth - box.clientWidth;
+  const cur = box.scrollLeft >= max - 4 ? cards.length - 1 : Math.round(box.scrollLeft / step);
+  document.querySelectorAll('#proj-dots button').forEach((b, k) => b.setAttribute('aria-current', k === cur ? 'true' : 'false'));
+}
+$('projects').addEventListener('scroll', () => requestAnimationFrame(updateDots), { passive: true });
+$('proj-dots').addEventListener('click', e => {
+  const b = e.target.closest('[data-dot]'); if (!b) return;
+  const box = $('projects'), c = box.children[+b.dataset.dot];
+  box.scrollTo({ left: c.offsetLeft - box.firstElementChild.offsetLeft, behavior: 'smooth' });
+});
 $('projects').addEventListener('click', e => { const b = e.target.closest('[data-open]'); if (b) openGallery(+b.dataset.open, b); });
 
 /* stack */
@@ -412,7 +448,7 @@ function renderStack() {
   $('stack-tabs').innerHTML = STACK.map((g, i) =>
     `<button type="button" role="tab" data-tab="${i}" aria-selected="${i === STACK_TAB}">${esc(g.tab)}</button>`).join('');
   $('stack-items').innerHTML = (STACK[STACK_TAB]?.items || []).map(it =>
-    `<div class="tool"><b>${esc(it.name)}</b><span>${esc(tr(it.d))}</span></div>`).join('');
+    `<div class="tool"><b>${esc(String(it.name).replace(/\s*,\s*/g, ', '))}</b><span>${esc(tr(it.d))}</span></div>`).join('');
 }
 $('stack-tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (b) { STACK_TAB = +b.dataset.tab; renderStack(); } });
 
