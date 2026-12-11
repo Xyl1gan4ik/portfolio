@@ -100,7 +100,7 @@ const STACK = [
     tab: 'Design & deploy',
     items: [
       { name: 'UI design', d: { uk: 'Макети і візуальний стиль під бренд', ro: 'Machete și stil vizual pentru brand', en: 'Mockups and brand visual style' } },
-      { name: 'Docker,Linux,DigitalOcean', d: { uk: 'Деплой, домени, HTTPS', ro: 'Deploy, domenii, HTTPS', en: 'Deploy, domains, HTTPS' } },
+      { name: 'Docker,Linux,DigitalOcean,CloudFlare', d: { uk: 'Деплой, домени, HTTPS', ro: 'Deploy, domenii, HTTPS', en: 'Deploy, domains, HTTPS' } },
       { name: 'Git / GitHub', d: { uk: 'Версії коду та автодеплой', ro: 'Versionare și deploy automat', en: 'Version control and auto-deploy' } }
     ]
   }

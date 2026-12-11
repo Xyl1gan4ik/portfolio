@@ -33,7 +33,7 @@
   /* header */
   header{position:sticky;top:0;z-index:20;background:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;padding-top:14px;padding-bottom:14px;border-bottom:3px solid #111}
   .logo{font-family:'Dela Gothic One',sans-serif;font-size:22px;text-decoration:none}
-  nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;font-size:15px;font-weight:700}
+  nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin-left:auto;font-size:15px;font-weight:700}
   nav a{text-decoration:none}
   .langs{display:flex;border:3px solid #111}
   .langs button{min-width:44px;min-height:38px;padding:0 10px;border:0;background:#fff;color:#111;font:700 13px Onest,sans-serif;cursor:pointer}
@@ -112,7 +112,9 @@
   .facts li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:2px solid #111;font-size:16px}
   .facts li span:first-child{color:#555}
   .facts li span:last-child{font-weight:700;text-align:right}
-  .json{border:3px solid #111;box-shadow:8px 8px 0 #111;background:#16161a}
+  .json{border:3px solid #111;box-shadow:8px 8px 0 #111;background:#16161a;min-width:0}
+  .json pre{margin:0;padding:24px;overflow-x:auto;color:#e8e8ec;font:400 14px/1.6 'JetBrains Mono',ui-monospace,monospace}
+  .json code{font:inherit}
 
   /* contact */
   .contact{background:#2f4bff;color:#fff}
@@ -138,9 +140,28 @@
   .lb-thumbs button{flex:0 0 auto;width:96px;aspect-ratio:16/10;padding:0;border:3px solid #444;background:#222;cursor:pointer;overflow:hidden;opacity:.6}
   .lb-thumbs button[aria-current="true"]{border-color:#ffd400;opacity:1}
   .lb-thumbs img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+  h1,h2,h3{overflow-wrap:break-word}
+  @media (max-width:720px){
+    /* шапка: одна строка «логотип + языки», ниже меню; не прилипает к экрану */
+    html{scroll-padding-top:12px}
+    header{position:static;padding-top:12px;padding-bottom:12px;gap:10px}
+    .logo{font-size:20px}
+    .langs button{min-width:40px;min-height:34px}
+    nav{order:3;width:100%;margin-left:0;justify-content:space-between;gap:8px;font-size:14px;padding-top:10px;border-top:2px solid #111}
+    /* тени не вылезают за край экрана */
+    .card,.json{box-shadow:5px 5px 0 #111;margin-right:5px}
+    .btn{box-shadow:4px 4px 0 #111}
+    .btn:hover{transform:none;box-shadow:4px 4px 0 #111}
+    /* кнопки одинаковой ширины */
+    .hero-actions .btn,.actions .btn{flex:1 1 100%;justify-content:center;margin-right:4px}
+    .grid{gap:28px}
+    .card-body{padding:20px}
+    .card-title a{font-size:24px}
+    .json pre{padding:18px;font-size:12px}
+    .about-text{font-size:18px}
+    .stat b{font-size:36px}
+  }
   @media (max-width:640px){
-    html{scroll-padding-top:150px}
-    nav{gap:8px 14px;font-size:14px}
     .lb-prev,.lb-next{top:auto;bottom:8px;transform:none}.lb-stage{padding-bottom:68px}.lb-thumbs button{width:72px}
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.shot-btn img{transition:none}.dot{animation:none}}
@@ -155,12 +176,12 @@
     <a href="#stack" data-i18n="nav_stack">Стек</a>
     <a href="#about" data-i18n="nav_about">Про мене</a>
     <a href="#contact" data-i18n="nav_contact">Контакти</a>
-    <div class="langs" role="group" aria-label="Language">
-      <button type="button" data-lang="uk" aria-pressed="true">UA</button>
-      <button type="button" data-lang="ro" aria-pressed="false">RO</button>
-      <button type="button" data-lang="en" aria-pressed="false">EN</button>
-    </div>
   </nav>
+  <div class="langs" role="group" aria-label="Language">
+    <button type="button" data-lang="uk" aria-pressed="true">UA</button>
+    <button type="button" data-lang="ro" aria-pressed="false">RO</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
 </header>
 
 <main>
