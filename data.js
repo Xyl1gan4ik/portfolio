@@ -54,7 +54,21 @@ const PROJECTS = [
       en: 'Store for professional cosmetics and salon services: filtered catalogue, multiple languages and currencies, and a custom admin panel for products, banners, orders and bookings.'
     }
   }
-];
+],
+  {
+    title: 'Rainbowls',
+    url: 'https://www.rainbowls.ro',
+    images: ['img/rainbowls/1.jpg', 'img/rainbowls/2.jpg', 'img/rainbowls/3.jpg'],
+    tags: ['Full-Stack', 'Admin panel', 'Food Delivery'],
+    type: { uk: 'Лендінг · ресторан', ro: 'Landing · restaurant', en: 'Landing · restaurant' },
+    desc: {
+      uk: 'Rainbowls — це заклад здорового фаст-кежуал харчування в Бухаресті, де готують яскраві поке-боули, салати, тости й десерти з вегетаріанськими та веганськими опціями та доставкою додому з чотирьох локацій міста.',
+      ro: 'Rainbowls este un local fast-casual cu mâncare sănătoasă din București, care servește poke bowls colorate, salate, toasturi și deserturi, cu opțiuni vegetariene și vegane și livrare la domiciliu din patru locații din oraș.',
+      en: 'Rainbowls is a healthy fast-casual spot in Bucharest serving colourful poke bowls, salads, toasts and desserts, with vegetarian and vegan options and home delivery from four locations across the city.'
+    }
+  };
+
+
 
 /* ---------- ТЕГИ В ШАПКЕ ---------- */
 const HERO_TAGS = ['Full-Stack Development', 'Admin panels', 'Online payments', 'E-commerce'];
