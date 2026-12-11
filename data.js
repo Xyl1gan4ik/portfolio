@@ -13,7 +13,8 @@
 const SITE = {
   name: { uk: 'Дмитро', ro: 'Dmytro', en: 'Dmytro' },
   email: 'dmitrijserban82@gmail.com',
-  telegram: 'username',        // ник БЕЗ @, например: dmitrij_serban
+  telegram: 'otcseller777',    // ник БЕЗ @
+  whatsapp: '40756388764',     // номер: только цифры, без + и пробелов. '' = кнопку не показывать
   age: 20,
   since: null,                 // год, когда начали делать сайты, например 2024. null = не показывать
   openToWork: true             // false = убрать бейдж «Відкритий до роботи»
@@ -88,50 +89,5 @@ const STACK = [
       { name: 'Vercel', d: { uk: 'Деплой, домени, HTTPS', ro: 'Deploy, domenii, HTTPS', en: 'Deploy, domains, HTTPS' } },
       { name: 'Git / GitHub', d: { uk: 'Версії коду та автодеплой', ro: 'Versionare și deploy automat', en: 'Version control and auto-deploy' } }
     ]
-  }
-];
-
-/* ---------- ПРИМЕРЫ КОДА. Лучше замените на куски из своих проектов ----------
-   Код пишется между обратными кавычками ` `. Внутри кода не используйте ` и ${ */
-const CODE = [
-  {
-    file: 'liqpay-callback.js',
-    code: `// Перевірка підпису від LiqPay перед оновленням статусу замовлення
-import crypto from 'node:crypto';
-
-export function verifyLiqPay(data, signature, privateKey) {
-  const expected = crypto
-    .createHash('sha1')
-    .update(privateKey + data + privateKey)
-    .digest('base64');
-  return expected === signature;
-}
-
-export function parsePayment(data) {
-  const p = JSON.parse(Buffer.from(data, 'base64').toString('utf8'));
-  return { orderId: p.order_id, status: p.status, amount: p.amount };
-}`
-  },
-  {
-    file: 'cart.js',
-    code: `// Підрахунок суми кошика: комплекси + соуси та додатки
-export function cartTotal(items) {
-  return items.reduce((sum, item) => {
-    const extras = (item.extras || [])
-      .reduce((s, e) => s + e.price * e.qty, 0);
-    return sum + item.price * item.qty + extras;
-  }, 0);
-}`
-  },
-  {
-    file: 'i18n.js',
-    code: `// Перемикач мов UA / RO / EN, як на цьому сайті
-function setLang(lang) {
-  document.documentElement.lang = lang;
-  document.querySelectorAll('[data-i18n]').forEach(el => {
-    el.textContent = DICT[lang][el.dataset.i18n];
-  });
-  localStorage.setItem('lang', lang);
-}`
   }
 ];
