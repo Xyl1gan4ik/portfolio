@@ -53,8 +53,7 @@ const PROJECTS = [
       ro: 'Magazin de cosmetice profesionale și servicii de salon: catalog cu filtre, mai multe limbi și valute, panou de administrare propriu pentru produse, bannere, comenzi și programări.',
       en: 'Store for professional cosmetics and salon services: filtered catalogue, multiple languages and currencies, and a custom admin panel for products, banners, orders and bookings.'
     }
-  }
-],
+  },
   {
     title: 'Rainbowls',
     url: 'https://www.rainbowls.ro',
@@ -66,7 +65,8 @@ const PROJECTS = [
       ro: 'Rainbowls este un local fast-casual cu mâncare sănătoasă din București, care servește poke bowls colorate, salate, toasturi și deserturi, cu opțiuni vegetariene și vegane și livrare la domiciliu din patru locații din oraș.',
       en: 'Rainbowls is a healthy fast-casual spot in Bucharest serving colourful poke bowls, salads, toasts and desserts, with vegetarian and vegan options and home delivery from four locations across the city.'
     }
-  };
+  }
+];
 
 
 
