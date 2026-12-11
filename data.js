@@ -26,7 +26,7 @@ const PROJECTS = [
     title: 'TviyLunch',
     url: 'https://tviylunch.com.ua',
     images: ['img/tviylunch/1.jpg', 'img/tviylunch/2.jpg'],
-    tags: ['Vercel', 'LiqPay', 'Admin panel'],
+    tags: ['Stripe', 'LiqPay', 'Admin panel'],
     type: {
       uk: 'Кейтеринг · доставка обідів',
       ro: 'Catering · livrare prânzuri',
@@ -57,36 +57,36 @@ const PROJECTS = [
 ];
 
 /* ---------- ТЕГИ В ШАПКЕ ---------- */
-const HERO_TAGS = ['HTML · CSS · JS', 'Admin panels', 'Online payments', 'Vercel'];
+const HERO_TAGS = ['Full-Stack Development', 'Admin panels', 'Online payments', 'E-commerce'];
 
 /* ---------- СТЕК (вкладки). ПРОВЕРЬТЕ: уберите то, с чем не работаете, добавьте своё ---------- */
 const STACK = [
   {
     tab: 'Frontend',
     items: [
-      { name: 'HTML / CSS', d: { uk: 'Адаптивна верстка під телефон і комп’ютер', ro: 'Layout responsive pentru telefon și desktop', en: 'Responsive layouts for phone and desktop' } },
+      { name: 'React,Next,TypeScript,Vue', d: { uk: 'Адаптивна верстка під телефон і комп’ютер', ro: 'Layout responsive pentru telefon și desktop', en: 'Responsive layouts for phone and desktop' } },
       { name: 'JavaScript', d: { uk: 'Кошик, фільтри, галереї, мультимовність', ro: 'Coș, filtre, galerii, multilingv', en: 'Cart, filters, galleries, multi-language' } }
     ]
   },
   {
     tab: 'Backend',
     items: [
-      { name: 'API', d: { uk: 'Замовлення, товари, меню, заявки', ro: 'Comenzi, produse, meniu, cereri', en: 'Orders, products, menus, requests' } },
-      { name: 'LiqPay', d: { uk: 'Онлайн-оплата карткою і статуси оплат', ro: 'Plată online cu cardul și statusuri', en: 'Card payments and payment statuses' } }
+      { name: 'Node.js,Next.js,Python', d: { uk: 'Замовлення, товари, меню, заявки', ro: 'Comenzi, produse, meniu, cereri', en: 'Orders, products, menus, requests' } },
+      { name: 'LiqPay,eMAG,NovaPost,Stripe', d: { uk: 'Онлайн-оплата карткою і статуси оплат', ro: 'Plată online cu cardul și statusuri', en: 'Card payments and payment statuses' } }
     ]
   },
   {
     tab: 'Data',
     items: [
-      { name: 'Database', d: { uk: 'Каталог, замовлення, клієнти', ro: 'Catalog, comenzi, clienți', en: 'Catalogue, orders, customers' } },
-      { name: 'Import / export', d: { uk: 'Масове завантаження товарів', ro: 'Încărcare în masă a produselor', en: 'Bulk product upload' } }
+      { name: 'MySQL,PostgreSQL,MongoDB,Supabase', d: { uk: 'Каталог, замовлення, клієнти', ro: 'Catalog, comenzi, clienți', en: 'Catalogue, orders, customers' } },
+      { name: 'Import / export,Excel etc.', d: { uk: 'Масове завантаження товарів', ro: 'Încărcare în masă a produselor', en: 'Bulk product upload' } }
     ]
   },
   {
     tab: 'Design & deploy',
     items: [
       { name: 'UI design', d: { uk: 'Макети і візуальний стиль під бренд', ro: 'Machete și stil vizual pentru brand', en: 'Mockups and brand visual style' } },
-      { name: 'Vercel', d: { uk: 'Деплой, домени, HTTPS', ro: 'Deploy, domenii, HTTPS', en: 'Deploy, domains, HTTPS' } },
+      { name: 'Docker,Linux,DigitalOcean,CloudFlare', d: { uk: 'Деплой, домени, HTTPS', ro: 'Deploy, domenii, HTTPS', en: 'Deploy, domains, HTTPS' } },
       { name: 'Git / GitHub', d: { uk: 'Версії коду та автодеплой', ro: 'Versionare și deploy automat', en: 'Version control and auto-deploy' } }
     ]
   }
