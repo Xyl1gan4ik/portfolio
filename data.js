@@ -39,6 +39,22 @@ const PROJECTS = [
     }
   },
   {
+    title: 'ФОРМАТ',
+    url: 'https://for-mat.shop',
+    images: ['img/format/1.jpg', 'img/format/2.jpg', 'img/format/3.jpg'],
+    tags: ['E-commerce', 'monobank', 'Нова пошта'],
+    type: {
+      uk: 'Інтернет-магазин · друк і наліпки',
+      ro: 'Magazin online · print și autocolante',
+      en: 'Online store · printing and stickers'
+    },
+    desc: {
+      uk: 'Інтернет-магазин студії цифрового друку з каталогом наліпок і картин на полотні, друком за фото клієнта, онлайн-оплатою через monobank і доставкою Новою поштою.',
+      ro: 'Magazin online pentru un studio de print digital, cu catalog de autocolante și tablouri pe pânză, print după fotografia clientului, plată online prin monobank și livrare cu Nova Poshta.',
+      en: 'Online store for a digital printing studio with a catalogue of stickers and canvas prints, printing from customer photos, monobank online payment and Nova Poshta delivery.'
+    }
+  },
+  {
     title: 'TviyLunch',
     url: 'https://tviylunch.com.ua',
     images: ['img/tviylunch/1.jpg', 'img/tviylunch/2.jpg'],
