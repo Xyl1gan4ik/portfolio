@@ -23,6 +23,22 @@ const SITE = {
 /* ---------- ПРОЕКТЫ ---------- */
 const PROJECTS = [
   {
+    title: 'Зграя',
+    url: 'https://zgraya-seven.vercel.app',
+    images: ['img/zgraya/1.jpg', 'img/zgraya/2.jpg', 'img/zgraya/3.jpg'],
+    tags: ['Відновлення сайту', 'UA · EN', 'Vercel'],
+    type: {
+      uk: 'Горілчаний бренд · відновлення і підтримка',
+      ro: 'Brand de vodcă · restaurare și mentenanță',
+      en: 'Vodka brand · restoration and support'
+    },
+    desc: {
+      uk: 'Відновив сайт горілчаного бренду після відходу попереднього розробника: переніс усі сторінки, дві мовні версії, 12 рецептів коктейлів, відео та анімації на новий хостинг. Далі веду підтримку і вношу правки клієнта.',
+      ro: 'Am restaurat site-ul unui brand de vodcă după plecarea dezvoltatorului anterior: am mutat toate paginile, cele două versiuni lingvistice, 12 rețete de cocktailuri, video și animații pe o nouă găzduire. Acum asigur mentenanța și fac modificările cerute de client.',
+      en: 'Restored a vodka brand\'s website after the previous developer left: moved every page, both language versions, 12 cocktail recipes, video and animations to new hosting. I now maintain it and make the client\'s changes.'
+    }
+  },
+  {
     title: 'TviyLunch',
     url: 'https://tviylunch.com.ua',
     images: ['img/tviylunch/1.jpg', 'img/tviylunch/2.jpg'],
