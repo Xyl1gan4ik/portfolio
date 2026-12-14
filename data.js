@@ -65,6 +65,18 @@ const PROJECTS = [
       ro: 'Rainbowls este un local fast-casual cu mâncare sănătoasă din București, care servește poke bowls colorate, salate, toasturi și deserturi, cu opțiuni vegetariene și vegane și livrare la domiciliu din patru locații din oraș.',
       en: 'Rainbowls is a healthy fast-casual spot in Bucharest serving colourful poke bowls, salads, toasts and desserts, with vegetarian and vegan options and home delivery from four locations across the city.'
     }
+  },
+    {
+    title: 'Zgraya',
+    url: 'https://zgraya-seven.vercel.app',
+    images: ['img/zgraya/1.jpg', 'img/zgraya/2.jpg', 'img/zgraya/3.jpg'],
+    tags: ['Full-Stack', 'Admin panel', 'Alcohol'],
+    type: { uk: 'Лендінг · алкоголь', ro: 'Landing · alcohol', en: 'Landing · alcohol' },
+    desc: {
+      uk: 'ZGRAYA — це самобутній бренд горілки, що поєднує сміливий характер, автентичність та преміальну якість.',
+      ro: 'ZGRAYA este un brand de vodcă distinctiv, care îmbină caracterul îndrăzneț, identitatea autentică și calitatea premium.',
+      en: 'ZGRAYA is a distinctive vodka brand combining bold character, authentic identity, and premium quality.'
+    }
   }
 ];
 
