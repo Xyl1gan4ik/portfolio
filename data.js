@@ -33,9 +33,9 @@ const PROJECTS = [
       en: 'Vodka brand · restoration and support'
     },
     desc: {
-      uk: 'Відновив сайт горілчаного бренду після відходу попереднього розробника: переніс усі сторінки, дві мовні версії, 12 рецептів коктейлів, відео та анімації на новий хостинг. Далі веду підтримку і вношу правки клієнта.',
-      ro: 'Am restaurat site-ul unui brand de vodcă după plecarea dezvoltatorului anterior: am mutat toate paginile, cele două versiuni lingvistice, 12 rețete de cocktailuri, video și animații pe o nouă găzduire. Acum asigur mentenanța și fac modificările cerute de client.',
-      en: 'Restored a vodka brand\'s website after the previous developer left: moved every page, both language versions, 12 cocktail recipes, video and animations to new hosting. I now maintain it and make the client\'s changes.'
+      uk: 'Відновив сайт горілчаного бренду з двома мовними версіями, рецептами коктейлів і відео на новому хостингу та веду його підтримку.',
+      ro: 'Am restaurat site-ul unui brand de vodcă, cu două versiuni lingvistice, rețete de cocktailuri și video, pe o nouă găzduire și asigur mentenanța lui.',
+      en: 'Restored a vodka brand\'s website, with two language versions, cocktail recipes and video, on new hosting and now maintain it.'
     }
   },
   {
